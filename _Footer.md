@@ -1,1 +1,1 @@
-a
+Reajustar disposicion del header sticky de "Volver hacia atras" en el formulario de alta/edicion de productos para que no se sobreponga con el contenido y ajustar alineación del botón de "volver" con el titulo del producto
