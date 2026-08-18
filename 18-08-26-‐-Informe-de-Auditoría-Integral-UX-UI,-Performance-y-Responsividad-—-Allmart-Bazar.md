@@ -1,4 +1,4 @@
-# 📊 Informe de Auditoría Integral UX/UI, Performance y Responsividad — Allmart Bazar
+# 📊 Datos de Ejecución
 
 **Fecha de Ejecución:** 18 de agosto de 2026, 05:38 p. m.  
 **URL Tienda Pública:** `http://localhost:5173` | **URL Admin Panel:** `http://localhost:5173/admin/dashboard`  
